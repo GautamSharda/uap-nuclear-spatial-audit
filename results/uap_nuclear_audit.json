@@ -1,0 +1,1124 @@
+{
+  "meta": {
+    "n_counties": 3109,
+    "us_contig_pop_2023": 332746351,
+    "us_contig_land_km2": 7655549.3,
+    "n_nuforc_2023_us": 87442,
+    "n_nuforc_2019_us": 64508,
+    "us_baseline_dens23_per_1000km2": 11.422,
+    "us_baseline_rate23_per_100k": 26.279,
+    "us_baseline_rate19_per_100k": 19.387,
+    "n_nuclear_power_plants": 58,
+    "n_control_power_plants": 512,
+    "n_nuclear_weapons_sites": 18,
+    "n_control_mil_airbases": 60,
+    "counties_within_30km_nuke_plant": 97,
+    "counties_within_50km_nuke_weapons": 49
+  },
+  "matched_pairs": {
+    "nuclear_power_plants_30km": {
+      "balance_median_pop": {
+        "treated": 78384,
+        "control": 78038
+      },
+      "naive_density_vs_us": {
+        "treated_mean_per_1000km2": 25.2,
+        "us_land_mean_per_1000km2": 11.42,
+        "naive_fold_vs_us": 2.206,
+        "control_mean_per_1000km2": 25.28
+      },
+      "nuforc_2023_rate_per_100k": {
+        "n_pairs": 58,
+        "mean_treated": 46.953,
+        "mean_control": 45.634,
+        "median_treated": 44.418,
+        "median_control": 40.645,
+        "rate_ratio_means": 1.0289,
+        "rate_ratio_medians": 1.0928,
+        "mean_diff": 1.319,
+        "median_diff": 4.0,
+        "treated_wins": 31,
+        "p_perm_excess_one_sided": 0.41056,
+        "p_perm_two_sided": 0.82382
+      },
+      "nuforc_2019_rate_per_100k": {
+        "n_pairs": 58,
+        "mean_treated": 34.979,
+        "mean_control": 37.055,
+        "median_treated": 31.314,
+        "median_control": 30.175,
+        "rate_ratio_means": 0.944,
+        "rate_ratio_medians": 1.0377,
+        "mean_diff": -2.077,
+        "median_diff": -0.36,
+        "treated_wins": 28,
+        "p_perm_excess_one_sided": 0.70543,
+        "p_perm_two_sided": 0.59094
+      }
+    },
+    "nuclear_power_plants_50km": {
+      "balance_median_pop": {
+        "treated": 316298,
+        "control": 312746
+      },
+      "naive_density_vs_us": {
+        "treated_mean_per_1000km2": 27.94,
+        "us_land_mean_per_1000km2": 11.42,
+        "naive_fold_vs_us": 2.446,
+        "control_mean_per_1000km2": 28.33
+      },
+      "nuforc_2023_rate_per_100k": {
+        "n_pairs": 58,
+        "mean_treated": 49.059,
+        "mean_control": 46.336,
+        "median_treated": 44.003,
+        "median_control": 42.837,
+        "rate_ratio_means": 1.0588,
+        "rate_ratio_medians": 1.0272,
+        "mean_diff": 2.723,
+        "median_diff": -0.218,
+        "treated_wins": 28,
+        "p_perm_excess_one_sided": 0.20958,
+        "p_perm_two_sided": 0.41286
+      },
+      "nuforc_2019_rate_per_100k": {
+        "n_pairs": 58,
+        "mean_treated": 36.124,
+        "mean_control": 36.216,
+        "median_treated": 32.8,
+        "median_control": 33.668,
+        "rate_ratio_means": 0.9975,
+        "rate_ratio_medians": 0.9742,
+        "mean_diff": -0.091,
+        "median_diff": -2.674,
+        "treated_wins": 23,
+        "p_perm_excess_one_sided": 0.51865,
+        "p_perm_two_sided": 0.9708
+      }
+    },
+    "nuclear_weapons_sites_30km": {
+      "balance_median_pop": {
+        "treated": 61784,
+        "control": 66984
+      },
+      "naive_density_vs_us": {
+        "treated_mean_per_1000km2": 29.94,
+        "us_land_mean_per_1000km2": 11.42,
+        "naive_fold_vs_us": 2.622,
+        "control_mean_per_1000km2": 41.09
+      },
+      "nuforc_2023_rate_per_100k": {
+        "n_pairs": 18,
+        "mean_treated": 39.85,
+        "mean_control": 59.117,
+        "median_treated": 33.001,
+        "median_control": 44.652,
+        "rate_ratio_means": 0.6741,
+        "rate_ratio_medians": 0.7391,
+        "mean_diff": -19.267,
+        "median_diff": -7.799,
+        "treated_wins": 7,
+        "p_perm_excess_one_sided": 0.91091,
+        "p_perm_two_sided": 0.18108
+      },
+      "nuforc_2019_rate_per_100k": {
+        "n_pairs": 18,
+        "mean_treated": 27.927,
+        "mean_control": 41.235,
+        "median_treated": 23.996,
+        "median_control": 34.019,
+        "rate_ratio_means": 0.6773,
+        "rate_ratio_medians": 0.7054,
+        "mean_diff": -13.308,
+        "median_diff": -6.223,
+        "treated_wins": 7,
+        "p_perm_excess_one_sided": 0.90781,
+        "p_perm_two_sided": 0.18518
+      }
+    },
+    "nuclear_weapons_sites_50km": {
+      "balance_median_pop": {
+        "treated": 194670,
+        "control": 173688
+      },
+      "naive_density_vs_us": {
+        "treated_mean_per_1000km2": 32.55,
+        "us_land_mean_per_1000km2": 11.42,
+        "naive_fold_vs_us": 2.849,
+        "control_mean_per_1000km2": 28.11
+      },
+      "nuforc_2023_rate_per_100k": {
+        "n_pairs": 18,
+        "mean_treated": 51.797,
+        "mean_control": 47.604,
+        "median_treated": 51.451,
+        "median_control": 36.11,
+        "rate_ratio_means": 1.0881,
+        "rate_ratio_medians": 1.4249,
+        "mean_diff": 4.192,
+        "median_diff": 5.964,
+        "treated_wins": 10,
+        "p_perm_excess_one_sided": 0.31557,
+        "p_perm_two_sided": 0.62794
+      },
+      "nuforc_2019_rate_per_100k": {
+        "n_pairs": 18,
+        "mean_treated": 43.215,
+        "mean_control": 33.819,
+        "median_treated": 36.177,
+        "median_control": 25.403,
+        "rate_ratio_means": 1.2779,
+        "rate_ratio_medians": 1.4241,
+        "mean_diff": 9.397,
+        "median_diff": 8.808,
+        "treated_wins": 12,
+        "p_perm_excess_one_sided": 0.16488,
+        "p_perm_two_sided": 0.32007
+      }
+    }
+  },
+  "distance_decay_rings": {
+    "nuclear_power_plants": [
+      {
+        "ring_km": "0-15",
+        "treated_mean_per_100k": 58.207,
+        "control_mean_per_100k": 42.009,
+        "ratio": 1.3856
+      },
+      {
+        "ring_km": "15-30",
+        "treated_mean_per_100k": 58.05,
+        "control_mean_per_100k": 58.403,
+        "ratio": 0.9939
+      },
+      {
+        "ring_km": "30-50",
+        "treated_mean_per_100k": 51.623,
+        "control_mean_per_100k": 49.049,
+        "ratio": 1.0525
+      },
+      {
+        "ring_km": "50-100",
+        "treated_mean_per_100k": 49.178,
+        "control_mean_per_100k": 44.817,
+        "ratio": 1.0973
+      }
+    ],
+    "nuclear_weapons_sites": [
+      {
+        "ring_km": "0-15",
+        "treated_mean_per_100k": 36.899,
+        "control_mean_per_100k": 35.801,
+        "ratio": 1.0307
+      },
+      {
+        "ring_km": "15-30",
+        "treated_mean_per_100k": 46.58,
+        "control_mean_per_100k": 47.048,
+        "ratio": 0.99
+      },
+      {
+        "ring_km": "30-50",
+        "treated_mean_per_100k": 55.636,
+        "control_mean_per_100k": 72.626,
+        "ratio": 0.7661
+      },
+      {
+        "ring_km": "50-100",
+        "treated_mean_per_100k": 83.728,
+        "control_mean_per_100k": 49.383,
+        "ratio": 1.6955
+      }
+    ]
+  },
+  "county_regressions": {
+    "quasi_poisson_2023_no_fe": {
+      "n": 3109,
+      "dispersion_phi": 22.645,
+      "r2": null,
+      "key_coefs": {
+        "log_pop": {
+          "beta": 0.82242,
+          "irr": 2.276,
+          "se_quasi": 0.01537,
+          "z": 53.495,
+          "p_two_sided": 0.0
+        },
+        "log_area": {
+          "beta": -0.07164,
+          "irr": 0.9309,
+          "se_quasi": 0.02101,
+          "z": -3.41,
+          "p_two_sided": 0.000648
+        },
+        "log_airports_50km": {
+          "beta": 0.32463,
+          "irr": 1.3835,
+          "se_quasi": 0.04366,
+          "z": 7.435,
+          "p_two_sided": 0.0
+        },
+        "lat_std": {
+          "beta": 0.10917,
+          "irr": 1.1154,
+          "se_quasi": 0.01729,
+          "z": 6.313,
+          "p_two_sided": 0.0
+        },
+        "lon_std": {
+          "beta": -0.28239,
+          "irr": 0.754,
+          "se_quasi": 0.01935,
+          "z": -14.596,
+          "p_two_sided": 0.0
+        },
+        "nuke_plant_30km": {
+          "beta": 0.12919,
+          "irr": 1.1379,
+          "se_quasi": 0.0803,
+          "z": 1.609,
+          "p_two_sided": 0.107646
+        },
+        "nuke_weapons_50km": {
+          "beta": 0.17703,
+          "irr": 1.1937,
+          "se_quasi": 0.08175,
+          "z": 2.166,
+          "p_two_sided": 0.030337
+        },
+        "ctrl_power_plant_30km": {
+          "beta": -0.0582,
+          "irr": 0.9435,
+          "se_quasi": 0.03912,
+          "z": -1.488,
+          "p_two_sided": 0.136867
+        },
+        "ctrl_mil_base_50km": {
+          "beta": 0.03721,
+          "irr": 1.0379,
+          "se_quasi": 0.04948,
+          "z": 0.752,
+          "p_two_sided": 0.452033
+        }
+      }
+    },
+    "quasi_poisson_2023_state_fe": {
+      "n": 3109,
+      "dispersion_phi": 13.197,
+      "r2": null,
+      "key_coefs": {
+        "log_pop": {
+          "beta": 0.78707,
+          "irr": 2.1969,
+          "se_quasi": 0.01282,
+          "z": 61.414,
+          "p_two_sided": 0.0
+        },
+        "log_area": {
+          "beta": -0.25525,
+          "irr": 0.7747,
+          "se_quasi": 0.01769,
+          "z": -14.428,
+          "p_two_sided": 0.0
+        },
+        "log_airports_50km": {
+          "beta": 0.282,
+          "irr": 1.3258,
+          "se_quasi": 0.0341,
+          "z": 8.27,
+          "p_two_sided": 0.0
+        },
+        "lat_std": {
+          "beta": -0.16483,
+          "irr": 0.848,
+          "se_quasi": 0.05652,
+          "z": -2.916,
+          "p_two_sided": 0.003544
+        },
+        "lon_std": {
+          "beta": -0.11558,
+          "irr": 0.8909,
+          "se_quasi": 0.13406,
+          "z": -0.862,
+          "p_two_sided": 0.388617
+        },
+        "nuke_plant_30km": {
+          "beta": 0.0486,
+          "irr": 1.0498,
+          "se_quasi": 0.06323,
+          "z": 0.769,
+          "p_two_sided": 0.442172
+        },
+        "nuke_weapons_50km": {
+          "beta": 0.17669,
+          "irr": 1.1933,
+          "se_quasi": 0.06733,
+          "z": 2.624,
+          "p_two_sided": 0.008681
+        },
+        "ctrl_power_plant_30km": {
+          "beta": 0.00173,
+          "irr": 1.0017,
+          "se_quasi": 0.03146,
+          "z": 0.055,
+          "p_two_sided": 0.956168
+        },
+        "ctrl_mil_base_50km": {
+          "beta": -0.0232,
+          "irr": 0.9771,
+          "se_quasi": 0.04046,
+          "z": -0.573,
+          "p_two_sided": 0.566431
+        }
+      }
+    },
+    "quasi_poisson_2019_state_fe": {
+      "n": 3109,
+      "dispersion_phi": 9.412,
+      "r2": null,
+      "key_coefs": {
+        "log_pop": {
+          "beta": 0.73325,
+          "irr": 2.0818,
+          "se_quasi": 0.01241,
+          "z": 59.083,
+          "p_two_sided": 0.0
+        },
+        "log_area": {
+          "beta": -0.19487,
+          "irr": 0.8229,
+          "se_quasi": 0.01774,
+          "z": -10.984,
+          "p_two_sided": 0.0
+        },
+        "log_airports_50km": {
+          "beta": 0.32281,
+          "irr": 1.381,
+          "se_quasi": 0.03347,
+          "z": 9.645,
+          "p_two_sided": 0.0
+        },
+        "lat_std": {
+          "beta": -0.10584,
+          "irr": 0.8996,
+          "se_quasi": 0.05425,
+          "z": -1.951,
+          "p_two_sided": 0.051047
+        },
+        "lon_std": {
+          "beta": -0.06256,
+          "irr": 0.9394,
+          "se_quasi": 0.12899,
+          "z": -0.485,
+          "p_two_sided": 0.627669
+        },
+        "nuke_plant_30km": {
+          "beta": 0.06739,
+          "irr": 1.0697,
+          "se_quasi": 0.06257,
+          "z": 1.077,
+          "p_two_sided": 0.281512
+        },
+        "nuke_weapons_50km": {
+          "beta": 0.20145,
+          "irr": 1.2232,
+          "se_quasi": 0.06481,
+          "z": 3.108,
+          "p_two_sided": 0.001883
+        },
+        "ctrl_power_plant_30km": {
+          "beta": 0.0231,
+          "irr": 1.0234,
+          "se_quasi": 0.03081,
+          "z": 0.75,
+          "p_two_sided": 0.453493
+        },
+        "ctrl_mil_base_50km": {
+          "beta": -0.06246,
+          "irr": 0.9395,
+          "se_quasi": 0.0402,
+          "z": -1.554,
+          "p_two_sided": 0.120256
+        }
+      }
+    },
+    "quasi_poisson_pre_starlink_1990_2018": {
+      "n": 3109,
+      "dispersion_phi": 11.336,
+      "r2": null,
+      "key_coefs": {
+        "log_pop": {
+          "beta": 0.79965,
+          "irr": 2.2248,
+          "se_quasi": 0.01328,
+          "z": 60.224,
+          "p_two_sided": 0.0
+        },
+        "log_area": {
+          "beta": -0.26291,
+          "irr": 0.7688,
+          "se_quasi": 0.01824,
+          "z": -14.412,
+          "p_two_sided": 0.0
+        },
+        "log_airports_50km": {
+          "beta": 0.27847,
+          "irr": 1.3211,
+          "se_quasi": 0.03517,
+          "z": 7.917,
+          "p_two_sided": 0.0
+        },
+        "lat_std": {
+          "beta": -0.153,
+          "irr": 0.8581,
+          "se_quasi": 0.05857,
+          "z": -2.612,
+          "p_two_sided": 0.008993
+        },
+        "lon_std": {
+          "beta": -0.09559,
+          "irr": 0.9088,
+          "se_quasi": 0.13922,
+          "z": -0.687,
+          "p_two_sided": 0.492318
+        },
+        "nuke_plant_30km": {
+          "beta": 0.0545,
+          "irr": 1.056,
+          "se_quasi": 0.0655,
+          "z": 0.832,
+          "p_two_sided": 0.405322
+        },
+        "nuke_weapons_50km": {
+          "beta": 0.18756,
+          "irr": 1.2063,
+          "se_quasi": 0.06871,
+          "z": 2.73,
+          "p_two_sided": 0.006338
+        },
+        "ctrl_power_plant_30km": {
+          "beta": -0.00502,
+          "irr": 0.995,
+          "se_quasi": 0.03259,
+          "z": -0.154,
+          "p_two_sided": 0.877512
+        },
+        "ctrl_mil_base_50km": {
+          "beta": -0.02949,
+          "irr": 0.9709,
+          "se_quasi": 0.0418,
+          "z": -0.706,
+          "p_two_sided": 0.480496
+        }
+      }
+    },
+    "quasi_poisson_post_starlink_2019_2023": {
+      "n": 3109,
+      "dispersion_phi": 2.678,
+      "r2": null,
+      "key_coefs": {
+        "log_pop": {
+          "beta": 0.75439,
+          "irr": 2.1263,
+          "se_quasi": 0.01506,
+          "z": 50.084,
+          "p_two_sided": 0.0
+        },
+        "log_area": {
+          "beta": -0.25708,
+          "irr": 0.7733,
+          "se_quasi": 0.0211,
+          "z": -12.184,
+          "p_two_sided": 0.0
+        },
+        "log_airports_50km": {
+          "beta": 0.2599,
+          "irr": 1.2968,
+          "se_quasi": 0.04059,
+          "z": 6.402,
+          "p_two_sided": 0.0
+        },
+        "lat_std": {
+          "beta": -0.29441,
+          "irr": 0.745,
+          "se_quasi": 0.06704,
+          "z": -4.392,
+          "p_two_sided": 1.1e-05
+        },
+        "lon_std": {
+          "beta": -0.08783,
+          "irr": 0.9159,
+          "se_quasi": 0.15716,
+          "z": -0.559,
+          "p_two_sided": 0.57625
+        },
+        "nuke_plant_30km": {
+          "beta": -0.00267,
+          "irr": 0.9973,
+          "se_quasi": 0.07479,
+          "z": -0.036,
+          "p_two_sided": 0.971559
+        },
+        "nuke_weapons_50km": {
+          "beta": 0.13768,
+          "irr": 1.1476,
+          "se_quasi": 0.08452,
+          "z": 1.629,
+          "p_two_sided": 0.103307
+        },
+        "ctrl_power_plant_30km": {
+          "beta": -0.00828,
+          "irr": 0.9918,
+          "se_quasi": 0.03723,
+          "z": -0.223,
+          "p_two_sided": 0.823904
+        },
+        "ctrl_mil_base_50km": {
+          "beta": 0.02453,
+          "irr": 1.0248,
+          "se_quasi": 0.04781,
+          "z": 0.513,
+          "p_two_sided": 0.60796
+        }
+      }
+    },
+    "quasi_poisson_structured_shapes": {
+      "n": 3109,
+      "dispersion_phi": 4.118,
+      "r2": null,
+      "key_coefs": {
+        "log_pop": {
+          "beta": 0.78635,
+          "irr": 2.1954,
+          "se_quasi": 0.01367,
+          "z": 57.514,
+          "p_two_sided": 0.0
+        },
+        "log_area": {
+          "beta": -0.24397,
+          "irr": 0.7835,
+          "se_quasi": 0.01883,
+          "z": -12.959,
+          "p_two_sided": 0.0
+        },
+        "log_airports_50km": {
+          "beta": 0.27941,
+          "irr": 1.3223,
+          "se_quasi": 0.03641,
+          "z": 7.675,
+          "p_two_sided": 0.0
+        },
+        "lat_std": {
+          "beta": -0.14078,
+          "irr": 0.8687,
+          "se_quasi": 0.05975,
+          "z": -2.356,
+          "p_two_sided": 0.018458
+        },
+        "lon_std": {
+          "beta": -0.12129,
+          "irr": 0.8858,
+          "se_quasi": 0.14119,
+          "z": -0.859,
+          "p_two_sided": 0.390313
+        },
+        "nuke_plant_30km": {
+          "beta": 0.05633,
+          "irr": 1.0579,
+          "se_quasi": 0.06638,
+          "z": 0.849,
+          "p_two_sided": 0.396107
+        },
+        "nuke_weapons_50km": {
+          "beta": 0.24205,
+          "irr": 1.2739,
+          "se_quasi": 0.07138,
+          "z": 3.391,
+          "p_two_sided": 0.000696
+        },
+        "ctrl_power_plant_30km": {
+          "beta": 0.03817,
+          "irr": 1.0389,
+          "se_quasi": 0.03307,
+          "z": 1.154,
+          "p_two_sided": 0.248409
+        },
+        "ctrl_mil_base_50km": {
+          "beta": -0.0045,
+          "irr": 0.9955,
+          "se_quasi": 0.04264,
+          "z": -0.105,
+          "p_two_sided": 0.916017
+        }
+      }
+    },
+    "quasi_poisson_lights_fireballs": {
+      "n": 3109,
+      "dispersion_phi": 6.603,
+      "r2": null,
+      "key_coefs": {
+        "log_pop": {
+          "beta": 0.78432,
+          "irr": 2.1909,
+          "se_quasi": 0.01365,
+          "z": 57.48,
+          "p_two_sided": 0.0
+        },
+        "log_area": {
+          "beta": -0.24939,
+          "irr": 0.7793,
+          "se_quasi": 0.01889,
+          "z": -13.202,
+          "p_two_sided": 0.0
+        },
+        "log_airports_50km": {
+          "beta": 0.271,
+          "irr": 1.3113,
+          "se_quasi": 0.03621,
+          "z": 7.485,
+          "p_two_sided": 0.0
+        },
+        "lat_std": {
+          "beta": -0.17212,
+          "irr": 0.8419,
+          "se_quasi": 0.0601,
+          "z": -2.864,
+          "p_two_sided": 0.004188
+        },
+        "lon_std": {
+          "beta": -0.00926,
+          "irr": 0.9908,
+          "se_quasi": 0.14331,
+          "z": -0.065,
+          "p_two_sided": 0.948498
+        },
+        "nuke_plant_30km": {
+          "beta": 0.0402,
+          "irr": 1.041,
+          "se_quasi": 0.0669,
+          "z": 0.601,
+          "p_two_sided": 0.547869
+        },
+        "nuke_weapons_50km": {
+          "beta": 0.09832,
+          "irr": 1.1033,
+          "se_quasi": 0.07386,
+          "z": 1.331,
+          "p_two_sided": 0.183108
+        },
+        "ctrl_power_plant_30km": {
+          "beta": -0.02169,
+          "irr": 0.9785,
+          "se_quasi": 0.03356,
+          "z": -0.646,
+          "p_two_sided": 0.518135
+        },
+        "ctrl_mil_base_50km": {
+          "beta": -0.01661,
+          "irr": 0.9835,
+          "se_quasi": 0.04327,
+          "z": -0.384,
+          "p_two_sided": 0.701037
+        }
+      }
+    },
+    "ols_hc1_lograte_state_fe": {
+      "n": 3109,
+      "dispersion_phi": null,
+      "r2": 0.2127,
+      "key_coefs": {
+        "log_pop": {
+          "beta": -0.17798,
+          "irr_exp_beta": 0.837,
+          "se_hc1": 0.02003,
+          "z": -8.886,
+          "p_two_sided": 0.0
+        },
+        "log_area": {
+          "beta": -0.2846,
+          "irr_exp_beta": 0.7523,
+          "se_hc1": 0.04478,
+          "z": -6.356,
+          "p_two_sided": 0.0
+        },
+        "log_airports_50km": {
+          "beta": 0.1897,
+          "irr_exp_beta": 1.2089,
+          "se_hc1": 0.04831,
+          "z": 3.927,
+          "p_two_sided": 8.6e-05
+        },
+        "lat_std": {
+          "beta": -0.00205,
+          "irr_exp_beta": 0.998,
+          "se_hc1": 0.06933,
+          "z": -0.03,
+          "p_two_sided": 0.976416
+        },
+        "lon_std": {
+          "beta": -0.70418,
+          "irr_exp_beta": 0.4945,
+          "se_hc1": 0.15193,
+          "z": -4.635,
+          "p_two_sided": 4e-06
+        },
+        "nuke_plant_30km": {
+          "beta": 0.00504,
+          "irr_exp_beta": 1.0051,
+          "se_hc1": 0.0862,
+          "z": 0.058,
+          "p_two_sided": 0.953377
+        },
+        "nuke_weapons_50km": {
+          "beta": 0.04179,
+          "irr_exp_beta": 1.0427,
+          "se_hc1": 0.12844,
+          "z": 0.325,
+          "p_two_sided": 0.744921
+        },
+        "ctrl_power_plant_30km": {
+          "beta": 0.00925,
+          "irr_exp_beta": 1.0093,
+          "se_hc1": 0.03993,
+          "z": 0.232,
+          "p_two_sided": 0.816876
+        },
+        "ctrl_mil_base_50km": {
+          "beta": -0.06809,
+          "irr_exp_beta": 0.9342,
+          "se_hc1": 0.07642,
+          "z": -0.891,
+          "p_two_sided": 0.372894
+        }
+      }
+    }
+  },
+  "nuclear_weapons_site_table": [
+    {
+      "site": "Malmstrom AFB (ICBM Wing)",
+      "state": "MT",
+      "category": "ICBM",
+      "pop_50km": 60234,
+      "uap23_50km": 42,
+      "rate23_per_100k": 69.73,
+      "matched_ctrl": "Grand Forks Air Force Base",
+      "ctrl_state": "ND",
+      "ctrl_pop_50km": 66659,
+      "ctrl_uap23_50km": 18,
+      "ctrl_rate23_per_100k": 27.0
+    },
+    {
+      "site": "Minot AFB (ICBM + B-52)",
+      "state": "ND",
+      "category": "ICBM",
+      "pop_50km": 51989,
+      "uap23_50km": 22,
+      "rate23_per_100k": 42.32,
+      "matched_ctrl": "Altus Air Force Base",
+      "ctrl_state": "OK",
+      "ctrl_pop_50km": 50000,
+      "ctrl_uap23_50km": 6,
+      "ctrl_rate23_per_100k": 12.0
+    },
+    {
+      "site": "F.E. Warren AFB (ICBM Wing)",
+      "state": "WY",
+      "category": "ICBM",
+      "pop_50km": 63335,
+      "uap23_50km": 38,
+      "rate23_per_100k": 60.0,
+      "matched_ctrl": "Vance Air Force Base",
+      "ctrl_state": "OK",
+      "ctrl_pop_50km": 55932,
+      "ctrl_uap23_50km": 18,
+      "ctrl_rate23_per_100k": 32.18
+    },
+    {
+      "site": "Whiteman AFB (B-2 Nuclear)",
+      "state": "MO",
+      "category": "Bomber",
+      "pop_50km": 69536,
+      "uap23_50km": 52,
+      "rate23_per_100k": 74.78,
+      "matched_ctrl": "Columbus Air Force Base",
+      "ctrl_state": "MS",
+      "ctrl_pop_50km": 73883,
+      "ctrl_uap23_50km": 27,
+      "ctrl_rate23_per_100k": 36.54
+    },
+    {
+      "site": "Barksdale AFB (B-52 Nuclear)",
+      "state": "LA",
+      "category": "Bomber",
+      "pop_50km": 290129,
+      "uap23_50km": 62,
+      "rate23_per_100k": 21.37,
+      "matched_ctrl": "Maxwell Air Force Base",
+      "ctrl_state": "AL",
+      "ctrl_pop_50km": 268044,
+      "ctrl_uap23_50km": 38,
+      "ctrl_rate23_per_100k": 14.18
+    },
+    {
+      "site": "Kirtland AFB / Sandia Labs",
+      "state": "NM",
+      "category": "Weapons/Lab",
+      "pop_50km": 715584,
+      "uap23_50km": 430,
+      "rate23_per_100k": 60.09,
+      "matched_ctrl": "Davis Monthan Air Force Base",
+      "ctrl_state": "AZ",
+      "ctrl_pop_50km": 709668,
+      "ctrl_uap23_50km": 463,
+      "ctrl_rate23_per_100k": 65.24
+    },
+    {
+      "site": "Naval Base Kitsap-Bangor (SSBN)",
+      "state": "WA",
+      "category": "SSBN",
+      "pop_50km": 1974714,
+      "uap23_50km": 1827,
+      "rate23_per_100k": 92.52,
+      "matched_ctrl": "McChord Air Force Base",
+      "ctrl_state": "WA",
+      "ctrl_pop_50km": 1472267,
+      "ctrl_uap23_50km": 1267,
+      "ctrl_rate23_per_100k": 86.06
+    },
+    {
+      "site": "Naval Sub Base Kings Bay (SSBN)",
+      "state": "GA",
+      "category": "SSBN",
+      "pop_50km": 98313,
+      "uap23_50km": 35,
+      "rate23_per_100k": 35.6,
+      "matched_ctrl": "MCAS New River / McCutcheon Field",
+      "ctrl_state": "NC",
+      "ctrl_pop_50km": 99332,
+      "ctrl_uap23_50km": 96,
+      "ctrl_rate23_per_100k": 96.65
+    },
+    {
+      "site": "Offutt AFB (STRATCOM)",
+      "state": "NE",
+      "category": "STRATCOM",
+      "pop_50km": 698406,
+      "uap23_50km": 232,
+      "rate23_per_100k": 33.22,
+      "matched_ctrl": "McConnell Air Force Base",
+      "ctrl_state": "KS",
+      "ctrl_pop_50km": 530332,
+      "ctrl_uap23_50km": 178,
+      "ctrl_rate23_per_100k": 33.56
+    },
+    {
+      "site": "Vandenberg SFB (ICBM Test)",
+      "state": "CA",
+      "category": "Test",
+      "pop_50km": 270368,
+      "uap23_50km": 116,
+      "rate23_per_100k": 42.9,
+      "matched_ctrl": "Edwards Air Force Base",
+      "ctrl_state": "CA",
+      "ctrl_pop_50km": 371268,
+      "ctrl_uap23_50km": 139,
+      "ctrl_rate23_per_100k": 37.44
+    },
+    {
+      "site": "Nevada National Security Site",
+      "state": "NV",
+      "category": "Test",
+      "pop_50km": 9293,
+      "uap23_50km": 0,
+      "rate23_per_100k": 0.0,
+      "matched_ctrl": "Fallon Naval Air Station",
+      "ctrl_state": "NV",
+      "ctrl_pop_50km": 15807,
+      "ctrl_uap23_50km": 14,
+      "ctrl_rate23_per_100k": 88.57
+    },
+    {
+      "site": "Los Alamos National Lab",
+      "state": "NM",
+      "category": "DOE Lab",
+      "pop_50km": 117387,
+      "uap23_50km": 134,
+      "rate23_per_100k": 114.15,
+      "matched_ctrl": "Yuma International Airport / Marine Corps Air Station Yuma",
+      "ctrl_state": "AZ",
+      "ctrl_pop_50km": 112123,
+      "ctrl_uap23_50km": 72,
+      "ctrl_rate23_per_100k": 64.22
+    },
+    {
+      "site": "Lawrence Livermore National Lab",
+      "state": "CA",
+      "category": "DOE Lab",
+      "pop_50km": 3934601,
+      "uap23_50km": 1061,
+      "rate23_per_100k": 26.97,
+      "matched_ctrl": "Miramar Marine Corps Air Station - Mitscher Field",
+      "ctrl_state": "CA",
+      "ctrl_pop_50km": 3041299,
+      "ctrl_uap23_50km": 1085,
+      "ctrl_rate23_per_100k": 35.68
+    },
+    {
+      "site": "Pantex Nuclear Weapons Plant",
+      "state": "TX",
+      "category": "DOE Prod",
+      "pop_50km": 233093,
+      "uap23_50km": 50,
+      "rate23_per_100k": 21.45,
+      "matched_ctrl": "Campbell Army Airfield (Fort Campbell)",
+      "ctrl_state": "KY",
+      "ctrl_pop_50km": 213031,
+      "ctrl_uap23_50km": 71,
+      "ctrl_rate23_per_100k": 33.33
+    },
+    {
+      "site": "Oak Ridge / Y-12 Complex",
+      "state": "TN",
+      "category": "DOE Prod",
+      "pop_50km": 359038,
+      "uap23_50km": 222,
+      "rate23_per_100k": 61.83,
+      "matched_ctrl": "Killeen Regional Airport / Robert Gray Army Airfield",
+      "ctrl_state": "TX",
+      "ctrl_pop_50km": 369008,
+      "ctrl_uap23_50km": 89,
+      "ctrl_rate23_per_100k": 24.12
+    },
+    {
+      "site": "Savannah River Site",
+      "state": "SC",
+      "category": "DOE Prod",
+      "pop_50km": 156246,
+      "uap23_50km": 95,
+      "rate23_per_100k": 60.8,
+      "matched_ctrl": "Beaufort MCAS - Merritt Field",
+      "ctrl_state": "SC",
+      "ctrl_pop_50km": 134345,
+      "ctrl_uap23_50km": 46,
+      "ctrl_rate23_per_100k": 34.24
+    },
+    {
+      "site": "Hanford Site",
+      "state": "WA",
+      "category": "DOE Legacy",
+      "pop_50km": 523461,
+      "uap23_50km": 180,
+      "rate23_per_100k": 34.39,
+      "matched_ctrl": "Beale Air Force Base",
+      "ctrl_state": "CA",
+      "ctrl_pop_50km": 598173,
+      "ctrl_uap23_50km": 323,
+      "ctrl_rate23_per_100k": 54.0
+    },
+    {
+      "site": "Idaho National Laboratory",
+      "state": "ID",
+      "category": "DOE Lab",
+      "pop_50km": 3740,
+      "uap23_50km": 3,
+      "rate23_per_100k": 80.22,
+      "matched_ctrl": "Mountain Home Air Force Base",
+      "ctrl_state": "ID",
+      "ctrl_pop_50km": 29312,
+      "ctrl_uap23_50km": 24,
+      "ctrl_rate23_per_100k": 81.88
+    }
+  ],
+  "leave_one_weapons_site_out_glm": [
+    {
+      "dropped": "Naval Base Kitsap-Bangor (SSBN)",
+      "irr": 0.7872,
+      "p": 0.003306
+    },
+    {
+      "dropped": "Kirtland AFB / Sandia Labs",
+      "irr": 1.1763,
+      "p": 0.018675
+    },
+    {
+      "dropped": "Los Alamos National Lab",
+      "irr": 1.1804,
+      "p": 0.014112
+    },
+    {
+      "dropped": "Oak Ridge / Y-12 Complex",
+      "irr": 1.1855,
+      "p": 0.014397
+    },
+    {
+      "dropped": "Minot AFB (ICBM + B-52)",
+      "irr": 1.1898,
+      "p": 0.010042
+    },
+    {
+      "dropped": "Idaho National Laboratory",
+      "irr": 1.193,
+      "p": 0.008797
+    },
+    {
+      "dropped": "Vandenberg SFB (ICBM Test)",
+      "irr": 1.1933,
+      "p": 0.008681
+    },
+    {
+      "dropped": "Nevada National Security Site",
+      "irr": 1.1933,
+      "p": 0.008681
+    },
+    {
+      "dropped": "F.E. Warren AFB (ICBM Wing)",
+      "irr": 1.1953,
+      "p": 0.008452
+    },
+    {
+      "dropped": "Pantex Nuclear Weapons Plant",
+      "irr": 1.1958,
+      "p": 0.008269
+    },
+    {
+      "dropped": "Whiteman AFB (B-2 Nuclear)",
+      "irr": 1.1962,
+      "p": 0.008295
+    },
+    {
+      "dropped": "Barksdale AFB (B-52 Nuclear)",
+      "irr": 1.1975,
+      "p": 0.007964
+    },
+    {
+      "dropped": "Malmstrom AFB (ICBM Wing)",
+      "irr": 1.1977,
+      "p": 0.007794
+    },
+    {
+      "dropped": "Offutt AFB (STRATCOM)",
+      "irr": 1.1997,
+      "p": 0.008324
+    },
+    {
+      "dropped": "Savannah River Site",
+      "irr": 1.2073,
+      "p": 0.005889
+    },
+    {
+      "dropped": "Naval Sub Base Kings Bay (SSBN)",
+      "irr": 1.215,
+      "p": 0.004087
+    },
+    {
+      "dropped": "Hanford Site",
+      "irr": 1.2185,
+      "p": 0.004648
+    },
+    {
+      "dropped": "Lawrence Livermore National Lab",
+      "irr": 1.8214,
+      "p": 0.0
+    }
+  ]
+}

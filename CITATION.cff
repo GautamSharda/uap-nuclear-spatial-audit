@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this audit, dataset, code, or manuscript, please cite it as below."
+type: software
+title: "Do UAP Sightings Cluster Around US Nuclear Facilities? A Matched-Facility & 3,109-County Spatial-Baseline Audit Across 151,950 Geocoded NUFORC Reports (1949-2023)"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+authors:
+  - family-names: "Sharda"
+    given-names: "Gautam"
+    email: "me@gautamsharda.com"
+    affiliation: "Independent Researcher"
+  - name: "Neon (Antigravity, Google DeepMind)"
+repository-code: "https://github.com/GautamSharda/uap-nuclear-spatial-audit"
+keywords:
+  - uap
+  - nuforc
+  - spatial-statistics
+  - nuclear
+  - replication
